@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanuja Tapre - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header/Navbar -->
+    <header>
+        <nav>
+            <div class="logo"><b>Tanuja</b></div>
+
+            <!-- Hamburger button (only visible on small screens) -->
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <main>
+        <section class="Home" id="home">
+            <div class="Home-text">
+                <h1 style="color: royalblue;">Hello, I'm Tanuja</h1>
+                <p>a passionate web developer</p>
+                <p>HTML | CSS</p>
+            </div>
+            <div class="Home-image">
+                <img src="zstar.jpeg" alt="Tanuja's Profile">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="About" id="about">
+            <h2 style="text-align: center;">About Me</h2>
+            <div class="about-container">
+                <div class="about-box">
+                    <p>I'm a 2nd Year IT Engineering Student</p>
+                </div>
+                <div class="about-box">
+                    <p>Creating Projects with HTML & CSS</p>
+                </div>
+                <div class="about-box">
+                    <p>Currently learning Bootstrap to enhance my projects</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="Skills" id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-container">
+
+                <!-- Video Editing -->
+                <div class="skill-box">
+                    <h3>Web Development</h3>
+                    <div class="flow-tree">
+                        <div class="branch">
+                            <span class="line"></span>
+                            <span class="tool">HTML</span>
+                        </div>
+                        <div class="branch">
+                            <span class="line"></span>
+                            <span class="tool">CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <h3>Thumbnail <span>Designing</span></h3>
+                    <div class="flow-tree">
+                        <div class="branch">
+                            <span class="line"></span>
+                            <span class="tool">Photopea</span>
+                        </div>
+                        <div class="branch">
+                            <span class="line"></span>
+                            <span class="tool">Canva</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <h3>Video Editing</h3>
+                    <div class="flow-tree">
+                        <div class="branch">
+                            <span class="line"></span>
+                            <span class="tool">VN Editor</span>
+                        </div>
+                        <div class="branch">
+                            <span class="line"></span>
+                            <span class="tool">Inshot</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="Contact" id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Name</label><br>
+                <input type="text" placeholder="Your Name"><br><br>
+
+                <label for="email">Email-ID</label><br>
+                <input type="email" placeholder="Your Email-ID"><br><br>
+
+                <label for="message">Message</label><br>
+                <textarea placeholder="Your Message"></textarea><br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+        <script>
+            const hamburger = document.querySelector(".hamburger");
+            const navMenu = document.querySelector("nav ul");
+
+            hamburger.addEventListener("click", () => {
+                navMenu.classList.toggle("show");
+            });
+        </script>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Tanuja Pravin Tapre | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
